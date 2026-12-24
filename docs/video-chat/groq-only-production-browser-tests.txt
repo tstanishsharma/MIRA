@@ -1,0 +1,4 @@
+PASS Fresh production Video route loads Groq-only UI
+PASS Microphone and Groq upload consent remain separate
+PASS No session start, capture, transcript, upload or saved-preference mutation
+PASS No JavaScript errors or external browser requests

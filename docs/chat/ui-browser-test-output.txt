@@ -1,0 +1,13 @@
+PASS desktop 1672x941: panels and input inside viewport; top-right controls removed
+PASS wide 1917x907: panels and input inside viewport; top-right controls removed
+PASS tablet 1100x900: panels and input inside viewport; top-right controls removed
+PASS mobile 390x844: panels and input inside viewport; top-right controls removed
+PASS Enter sends; Shift+Enter newline; safe streamed reply visible
+PASS Visible partial sentence before completion; Stop reaches provider cancellation
+PASS Notes save / edit / delete rendered correctly in the complete card
+PASS Provider failure and Retry without duplicating user turns
+PASS Paperclip upload and explicit attachment notice before any reply
+PASS Fake microphone/STT transcript inserted for review, not auto-sent
+PASS OAuth Connect dialog / consent / mocked authorization handoff (not a live sign-in)
+PASS Offline grounding; crisis bypass with zero provider calls, hidden chips/encouragement
+PASS No unexpected outbound browser hosts or JavaScript errors

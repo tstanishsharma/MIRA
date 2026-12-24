@@ -1,0 +1,7 @@
+2026-10-20 18:46:08.922 Uvicorn server started on 127.0.0.1:8507
+WARNING: Static file serving is enabled, but no static folder found at C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\tests\e2e\static. To disable static file serving, set server.enableStaticServing to false.
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8507
+

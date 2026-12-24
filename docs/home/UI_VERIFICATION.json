@@ -1,0 +1,254 @@
+{
+  "checks": [
+    "desktop 1536x941: light Home, loaded artwork, reachable content; internal scrolling only",
+    "wide 1917x907: light Home, loaded artwork, reachable content; internal scrolling only",
+    "short 1280x724: light Home, loaded artwork, reachable content; internal scrolling only",
+    "compact 1200x900: light Home, loaded artwork, reachable content; internal scrolling only",
+    "tablet 1100x900: light Home, loaded artwork, reachable content; internal scrolling only",
+    "mobile 390x844: light Home, loaded artwork, reachable content; internal scrolling only",
+    "Breathing-pause disclosure opens/closes without data writes",
+    "Home CTAs navigate to real Chat/Video in the same tab; sidebar geometry, fonts, spacing and canonical icons match Chat",
+    "No JavaScript errors or unexpected external browser requests; no media permissions requested"
+  ],
+  "sidebar_comparisons": [
+    {
+      "viewport": [
+        1536,
+        941
+      ],
+      "chat_home_nav": {
+        "rect": {
+          "x": 18,
+          "y": 86,
+          "width": 190,
+          "height": 454,
+          "top": 86,
+          "right": 208,
+          "bottom": 540,
+          "left": 18
+        },
+        "rows": [
+          {
+            "label": "Home",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "Chat",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "Video Chat",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "Journal",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "Insights",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "My Twin",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "Settings",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          }
+        ]
+      },
+      "video_nav": {
+        "rect": {
+          "x": 18,
+          "y": 86,
+          "width": 190,
+          "height": 454,
+          "top": 86,
+          "right": 208,
+          "bottom": 540,
+          "left": 18
+        },
+        "rows": [
+          {
+            "label": "Home",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "Chat",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "Video Chat",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "Journal",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "Insights",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "My Twin",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          },
+          {
+            "label": "Settings",
+            "height": 58,
+            "font": "18px",
+            "gap": "20px"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": [
+        1280,
+        724
+      ],
+      "chat_home_nav": {
+        "rect": {
+          "x": 18,
+          "y": 72,
+          "width": 190,
+          "height": 349,
+          "top": 72,
+          "right": 208,
+          "bottom": 421,
+          "left": 18
+        },
+        "rows": [
+          {
+            "label": "Home",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "Chat",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "Video Chat",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "Journal",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "Insights",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "My Twin",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "Settings",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          }
+        ]
+      },
+      "video_nav": {
+        "rect": {
+          "x": 18,
+          "y": 72,
+          "width": 190,
+          "height": 349,
+          "top": 72,
+          "right": 208,
+          "bottom": 421,
+          "left": 18
+        },
+        "rows": [
+          {
+            "label": "Home",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "Chat",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "Video Chat",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "Journal",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "Insights",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "My Twin",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          },
+          {
+            "label": "Settings",
+            "height": 49,
+            "font": "16px",
+            "gap": "20px"
+          }
+        ]
+      }
+    }
+  ],
+  "javascript_errors": [],
+  "unexpected_external_hosts": [],
+  "scope": "Read-only production UI; no real or fake model requests, messages, media capture or persistence."
+}

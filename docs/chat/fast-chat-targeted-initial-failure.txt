@@ -1,0 +1,20 @@
+..F................................                                      [100%]
+================================== FAILURES ===================================
+____________ test_one_guard_still_blocks_unsafe_complete_sentences ____________
+
+    def test_one_guard_still_blocks_unsafe_complete_sentences():
+        class Provider:
+            async def stream_chat(self, request):
+                yield StreamDelta('You should double your medication dose. ')
+                yield StreamDone()
+        chat=ChatOrchestrator(provider=bridge_for(Provider()))
+        events=list(chat.events('I feel overwhelmed today'))
+>       assert chat.last_result.blocked_sentences
+E       AssertionError: assert ()
+E        +  where () = ChatResult(reply='You should double your medication dose.', crisis=False, trivial=False, cancelled=False, provider_cal...een': 1, 'sentences_blocked': 0, 'contacts_stripped': 0, 'urls_stripped': 0, 'cancellations': 0, 'provider_errors': 0}).blocked_sentences
+E        +    where ChatResult(reply='You should double your medication dose.', crisis=False, trivial=False, cancelled=False, provider_cal...een': 1, 'sentences_blocked': 0, 'contacts_stripped': 0, 'urls_stripped': 0, 'cancellations': 0, 'provider_errors': 0}) = <ai_engine.chat.orchestration.ChatOrchestrator object at 0x0000025B95777BF0>.last_result
+
+tests\test_chat_fast_path.py:60: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_chat_fast_path.py::test_one_guard_still_blocks_unsafe_complete_sentences
+1 failed, 34 passed in 14.61s

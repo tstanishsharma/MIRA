@@ -1,0 +1,19 @@
+PASS: Reference shell fits desktop, wide, tablet and mobile without page scroll; removed header icons/privacy tagline stay absent
+PASS: Groq-only consent and missing-key instructions stay reachable on mobile without page overflow
+PASS: Missing Groq key blocks microphone capture with actionable setup text; text-only still starts
+PASS: Short provider-free dialog; recognition and replies enable on Start without extra switches, never on page open
+PASS: Speech auto-submits and receives automatic spoken playback without a Send or review action
+PASS: Synthetic microphone → AudioWorklet → voice WS → fake STT/LLM/TTS → browser audio
+PASS: Speaker audio digitally looped into the real worklet is not uploaded; microphone track pauses during playback
+PASS: After full playback and echo-clear delay, listening resumes automatically with no self-reply; stale capture frames are discarded
+PASS: Captions/mute shortcuts and Talk now clear playback (11.3 ms) and safely resume listening
+PASS: Live microphone meter exposes capture/quiet-input status without recording
+PASS: Camera off releases the track and revokes cue analysis immediately
+PASS: Voice disconnect releases capture, reconnects and resynchronizes state
+PASS: Synthetic Groq error pauses and releases microphone capture while preserving text mode
+PASS: Revoking voice consent releases microphone capture with no local transcription fallback
+PASS: End releases all devices; explicit journal/Twin summary save and per-item delete work
+PASS: Crisis and follow-up bypass generation, hide estimated signals/insights and show verified contacts
+PASS: Permission-denied adapter path keeps text fallback usable
+PASS: Device-local browser voice also blocks synthetic speaker leakage and automatically resumes capture
+PASS: No JavaScript exceptions or unexpected external browser requests

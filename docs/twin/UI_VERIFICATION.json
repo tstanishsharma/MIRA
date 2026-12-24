@@ -1,0 +1,20 @@
+{
+  "checks": [
+    "desktop 1536x941: viewport-bounded, internal scroll, reachable footer, local icon mask",
+    "wide 1917x907: viewport-bounded, internal scroll, reachable footer, local icon mask",
+    "short 1280x724: viewport-bounded, internal scroll, reachable footer, local icon mask",
+    "compact 1200x900: viewport-bounded, internal scroll, reachable footer, local icon mask",
+    "tablet 1100x900: viewport-bounded, internal scroll, reachable footer, local icon mask",
+    "mobile 390x844: viewport-bounded, internal scroll, reachable footer, local icon mask",
+    "very-short 1024x600: viewport-bounded, internal scroll, reachable footer, local icon mask",
+    "Production My Twin sidebar matches Chat geometry, font sizes and exact icon masks; no consent changed",
+    "Synthetic chart (desktop/mobile), style associations, underlying table and persisted pointer/keyboard opt-in/opt-out work",
+    "Synthetic memory search, explicit export and confirmed single-memory deletion work",
+    "Empty, recovered, unavailable and crisis-paused states are honest and safe",
+    "No JS errors, external browser requests, model calls or media permission requests"
+  ],
+  "javascript_errors": [],
+  "unexpected_external_hosts": [],
+  "media_capture_attempts": [],
+  "scope": "Production read-only layout/sidebar checks. All writes, summaries, charts, export and deletion use disposable synthetic data on 8505. No real models or physical media tested."
+}

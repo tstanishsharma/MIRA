@@ -1,0 +1,12 @@
+Present: models\video-chat\whisper-tiny\config.json
+Present: models\video-chat\whisper-tiny\model.bin
+Present: models\video-chat\whisper-tiny\tokenizer.json
+Present: models\video-chat\whisper-tiny\vocabulary.txt
+Present: models\video-chat\piper\en_US-lessac-medium.onnx
+Present: models\video-chat\piper\en_US-lessac-medium.onnx.json
+Downloading: models\video-chat\piper\MODEL_CARD
+Present: models\video-chat\face_landmarker.task
+Downloading: models\downloads\ollama-windows-amd64.zip
+Portable CPU runtime installed inside tools/ollama.
+Pulling local phi3:3.8b (setup-time download only).
+Local media models ready. No models will be downloaded during sessions.

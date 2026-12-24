@@ -1,0 +1,68 @@
+{
+  "hardware": {
+    "platform": "win32",
+    "cpu_logical": 8,
+    "total_ram_bytes": 8247566336
+  },
+  "runs": [
+    {
+      "turn_id": 1,
+      "end_of_user_speech_ms": 0.0,
+      "stt_done_ms": 5925.05,
+      "rag_done_ms": 5925.27,
+      "llm_first_token_ms": 31168.91,
+      "first_tts_chunk_ms": 34452.64,
+      "generation_done_ms": 37851.59,
+      "run": 1,
+      "provider": "phi3:3.8b \u00b7 local",
+      "audio_bytes": 327336,
+      "error_code": "",
+      "first_audio_played_ms": null,
+      "stt_confidence": 0.7767546265271242
+    },
+    {
+      "turn_id": 1,
+      "end_of_user_speech_ms": 0.0,
+      "stt_done_ms": 2562.34,
+      "rag_done_ms": 2563.14,
+      "llm_first_token_ms": 3252.21,
+      "first_tts_chunk_ms": 6215.33,
+      "generation_done_ms": 11700.51,
+      "run": 2,
+      "provider": "phi3:3.8b \u00b7 local",
+      "audio_bytes": 393896,
+      "error_code": "",
+      "first_audio_played_ms": null,
+      "stt_confidence": 0.7767546265271242
+    },
+    {
+      "turn_id": 1,
+      "end_of_user_speech_ms": 0.0,
+      "stt_done_ms": 2126.49,
+      "rag_done_ms": 2126.63,
+      "llm_first_token_ms": 2440.22,
+      "first_tts_chunk_ms": 5846.9,
+      "generation_done_ms": 10274.17,
+      "run": 3,
+      "provider": "phi3:3.8b \u00b7 local",
+      "audio_bytes": 339624,
+      "error_code": "",
+      "first_audio_played_ms": null,
+      "stt_confidence": 0.7767546265271242
+    }
+  ],
+  "source_piper_cold_ms": 5838.79,
+  "server_first_audio_p50_ms": 6215.33,
+  "server_first_audio_p95_ms": 31628.91,
+  "peak_memory": {
+    "process_tree_rss_bytes": 2981687296,
+    "system_used_bytes": 8242900992
+  },
+  "notes": [
+    "Real local models and synthetic nonpersonal speech; no cloud requests.",
+    "Piper is warmed by synthetic input preparation; Whisper and Phi-3 are cold on the first run.",
+    "Client/physical playback latency is not measured by this server benchmark.",
+    "Timeout raised to 100 seconds for measurement; normal calls gracefully fall back after 40 seconds.",
+    "No transcript or raw media is logged or saved."
+  ]
+}

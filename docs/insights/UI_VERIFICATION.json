@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "desktop 1536x941: bounded layout, internal scrolling, reachable footer and local icons",
+    "wide 1917x907: bounded layout, internal scrolling, reachable footer and local icons",
+    "short 1280x724: bounded layout, internal scrolling, reachable footer and local icons",
+    "compact 1200x900: bounded layout, internal scrolling, reachable footer and local icons",
+    "tablet 1100x900: bounded layout, internal scrolling, reachable footer and local icons",
+    "mobile 390x844: bounded layout, internal scrolling, reachable footer and local icons",
+    "small-mobile 320x568: bounded layout, internal scrolling, reachable footer and local icons",
+    "very-short 1024x600: bounded layout, internal scrolling, reachable footer and local icons",
+    "Exact Chat sidebar geometry, fonts and icon masks; legacy working bookmark selects Insights",
+    "Date filters update actual counts, plot and style aggregates; small samples have no success rates or predicted mood",
+    "Source data, method disclosure and mobile chart/style layouts work; viewing/filtering leaves database and consent unchanged",
+    "Honest empty, unavailable and recovery states; crisis latch hides analytics and date controls",
+    "No JS errors, unexpected external browser requests or media-capture attempts; no model calls by Insights"
+  ],
+  "javascript_errors": [],
+  "unexpected_external_hosts": [],
+  "media_capture_attempts": [],
+  "scope": "Read-only production geometry/sidebar checks. Populated charts, date ranges and failure states use disposable synthetic data on port 8506, never real private messages or live providers."
+}

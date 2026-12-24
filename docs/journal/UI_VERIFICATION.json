@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "desktop 1536x941: bounded Journal, internal scrolling, reachable footer and mobile navigation",
+    "wide 1917x907: bounded Journal, internal scrolling, reachable footer and mobile navigation",
+    "short 1280x724: bounded Journal, internal scrolling, reachable footer and mobile navigation",
+    "compact 1200x900: bounded Journal, internal scrolling, reachable footer and mobile navigation",
+    "tablet 1100x900: bounded Journal, internal scrolling, reachable footer and mobile navigation",
+    "mobile 390x844: bounded Journal, internal scrolling, reachable footer and mobile navigation",
+    "small-mobile 320x568: bounded Journal, internal scrolling, reachable footer and mobile navigation",
+    "very-short 1024x600: bounded Journal, internal scrolling, reachable footer and mobile navigation",
+    "Journal matches exact Chat sidebar geometry/fonts/icons; legacy Life Map bookmark works",
+    "Search and pagination work; explicit export includes all matching entries, not just the visible page; reads do not alter data",
+    "Create/edit/confirmed-delete work; HTML is escaped, validation preserves drafts, private writing never enables extraction",
+    "Optional prompt is not saved as user writing; closing a dialog does not silently save or reopen it",
+    "Separate context consent, evidence/correction, scoped check-in dismissal, explicit local recompute and removal work even after opting out",
+    "Journal-video and Twin copies are separate; confirmed deletion does not delete other Chat notes or the other copy",
+    "Mobile entries and editor remain usable with internal scrolling and reachable actions",
+    "Unavailable storage is disclosed; crisis mode allows private writing but suppresses context, associations and Twin features",
+    "No JavaScript errors, unexpected external browser requests, media capture or Journal model calls"
+  ],
+  "javascript_errors": [],
+  "unexpected_external_hosts": [],
+  "media_capture_attempts": [],
+  "scope": "Production read-only layout/navigation checks. All writing, export, consent changes, corrections, analysis and deletions use disposable synthetic records on port 8507; no real personal history or providers."
+}

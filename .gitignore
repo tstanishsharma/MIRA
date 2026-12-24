@@ -1,0 +1,43 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.pyright/
+
+# Local environments and secrets
+.venv/
+venv/
+**/.venv/
+.env
+**/.env
+
+# Generated datasets and local persistence
+ai_engine/chroma_db/
+ai_engine/chroma_db.broken/
+ai_engine/data/*.json
+ai_engine/data/*.jsonl
+ai_engine/data/*.csv
+ai_engine/data/*.db
+ai_engine/data/chat_consent.json
+ai_engine/data/chat_history.json
+ai_engine/data/chat_notes.sqlite3
+ai_engine/data/chatgpt-oauth.json
+streamlit*.log
+ai_engine/data/video-chat/
+ai_engine/data/twin-recovery/
+# Downloaded local video models / portable runtime; never commit binaries or recordings.
+models/
+tools/ollama/
+docs/video-chat/*runtime*.log
+docs/video-chat/ollama-assets.html
+docs/video-chat/ollama-release-metadata.json
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+
+# Retired pre-refactor application directory (local environments only)
+AI-engine/
+_archive/
+

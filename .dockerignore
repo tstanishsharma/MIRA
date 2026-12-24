@@ -1,0 +1,33 @@
+# Ignore virtual environment
+.venv/
+venv/
+AI-engine/
+*.env
+**/.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Model and binary files
+*.pkl
+*.pt
+*.bin
+*.model
+
+# Jupyter notebooks (optional if not needed in container)
+*.ipynb
+
+# Node (in case any frontend stuff appears)
+node_modules/
+
+# Databases (if local dev only)
+chroma_db/
+ai_engine/chroma_db.broken/
+rag/chroma_db/
+*.sqlite3
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db

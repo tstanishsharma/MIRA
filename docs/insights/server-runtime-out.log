@@ -1,0 +1,160 @@
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8501
+
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8501
+
+────────────────────────── Traceback (most recent call last) ───────────────────────────
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit  
+  \runtime\scriptrunner\exec_code.py:136 in exec_func_with_error_handling               
+                                                                                        
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit  
+  \runtime\scriptrunner\script_runner.py:827 in code_to_exec                            
+                                                                                        
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\ai_engine\app.py:50 in <module>    
+                                                                                        
+      47 from ai_engine.home_page import render_home_page  # noqa: E402                 
+      48 from ai_engine.twin_page import render_twin_page  # noqa: E402                 
+      49 from ai_engine.insights_page import render_insights_page  # noqa: E402         
+  >   50 from ai_engine.personalization.runtime import open_local_engine  # noqa: E402  
+      51 from ai_engine.navigation import PRIMARY_NAVIGATION  # noqa: E402              
+      52                                                                                
+      53 create_rag_pipeline = _rag.create_rag_pipeline                                 
+                                                                                        
+  C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\journal_page.py:14 in    
+  <module>                                                                              
+                                                                                        
+     11                                                                                 
+     12 from ai_engine.chat.notes import LocalNotesStore                                
+     13 from ai_engine.icons import mask_uri                                            
+  >  14 from ai_engine.life_map.service import FEELINGS                                 
+     15 from ai_engine.navigation import PRIMARY_NAVIGATION                             
+     16 from ai_engine.video_chat.storage import TwinBridge                             
+     17                                                                                 
+────────────────────────────────────────────────────────────────────────────────────────
+ImportError: cannot import name 'FEELINGS' from 'ai_engine.life_map.service' 
+(C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\life_map\service.py)
+────────────────────────── Traceback (most recent call last) ───────────────────────────
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit  
+  \runtime\scriptrunner\exec_code.py:136 in exec_func_with_error_handling               
+                                                                                        
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit  
+  \runtime\scriptrunner\script_runner.py:827 in code_to_exec                            
+                                                                                        
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\ai_engine\app.py:50 in <module>    
+                                                                                        
+      47 from ai_engine.home_page import render_home_page  # noqa: E402                 
+      48 from ai_engine.twin_page import render_twin_page  # noqa: E402                 
+      49 from ai_engine.insights_page import render_insights_page  # noqa: E402         
+  >   50 from ai_engine.journal_page import render_journal_page  # noqa: E402           
+      51 from ai_engine.personalization.runtime import open_local_engine  # noqa: E402  
+      52 from ai_engine.navigation import PRIMARY_NAVIGATION  # noqa: E402              
+      53                                                                                
+                                                                                        
+  C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\journal_page.py:14 in    
+  <module>                                                                              
+                                                                                        
+     11                                                                                 
+     12 from ai_engine.chat.notes import LocalNotesStore                                
+     13 from ai_engine.icons import mask_uri                                            
+  >  14 from ai_engine.life_map.service import FEELINGS                                 
+     15 from ai_engine.navigation import PRIMARY_NAVIGATION                             
+     16 from ai_engine.video_chat.storage import TwinBridge                             
+     17                                                                                 
+────────────────────────────────────────────────────────────────────────────────────────
+ImportError: cannot import name 'FEELINGS' from 'ai_engine.life_map.service' 
+(C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\life_map\service.py)
+────────────────────────── Traceback (most recent call last) ───────────────────────────
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit  
+  \runtime\scriptrunner\exec_code.py:136 in exec_func_with_error_handling               
+                                                                                        
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit  
+  \runtime\scriptrunner\script_runner.py:827 in code_to_exec                            
+                                                                                        
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\ai_engine\app.py:50 in <module>    
+                                                                                        
+      47 from ai_engine.home_page import render_home_page  # noqa: E402                 
+      48 from ai_engine.twin_page import render_twin_page  # noqa: E402                 
+      49 from ai_engine.insights_page import render_insights_page  # noqa: E402         
+  >   50 from ai_engine.journal_page import render_journal_page  # noqa: E402           
+      51 from ai_engine.personalization.runtime import open_local_engine  # noqa: E402  
+      52 from ai_engine.navigation import PRIMARY_NAVIGATION  # noqa: E402              
+      53                                                                                
+                                                                                        
+  C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\journal_page.py:14 in    
+  <module>                                                                              
+                                                                                        
+     11                                                                                 
+     12 from ai_engine.chat.notes import LocalNotesStore                                
+     13 from ai_engine.icons import mask_uri                                            
+  >  14 from ai_engine.life_map.service import FEELINGS                                 
+     15 from ai_engine.navigation import PRIMARY_NAVIGATION                             
+     16 from ai_engine.video_chat.storage import TwinBridge                             
+     17                                                                                 
+────────────────────────────────────────────────────────────────────────────────────────
+ImportError: cannot import name 'FEELINGS' from 'ai_engine.life_map.service' 
+(C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\life_map\service.py)
+────────────────────────── Traceback (most recent call last) ───────────────────────────
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit  
+  \runtime\scriptrunner\exec_code.py:136 in exec_func_with_error_handling               
+                                                                                        
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit  
+  \runtime\scriptrunner\script_runner.py:827 in code_to_exec                            
+                                                                                        
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\ai_engine\app.py:50 in <module>    
+                                                                                        
+      47 from ai_engine.home_page import render_home_page  # noqa: E402                 
+      48 from ai_engine.twin_page import render_twin_page  # noqa: E402                 
+      49 from ai_engine.insights_page import render_insights_page  # noqa: E402         
+  >   50 from ai_engine.journal_page import render_journal_page  # noqa: E402           
+      51 from ai_engine.personalization.runtime import open_local_engine  # noqa: E402  
+      52 from ai_engine.navigation import PRIMARY_NAVIGATION  # noqa: E402              
+      53                                                                                
+                                                                                        
+  C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\journal_page.py:14 in    
+  <module>                                                                              
+                                                                                        
+     11                                                                                 
+     12 from ai_engine.chat.notes import LocalNotesStore                                
+     13 from ai_engine.icons import mask_uri                                            
+  >  14 from ai_engine.life_map.service import FEELINGS                                 
+     15 from ai_engine.navigation import PRIMARY_NAVIGATION                             
+     16 from ai_engine.video_chat.storage import TwinBridge                             
+     17                                                                                 
+────────────────────────────────────────────────────────────────────────────────────────
+ImportError: cannot import name 'FEELINGS' from 'ai_engine.life_map.service' 
+(C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\life_map\service.py)
+────────────────────────── Traceback (most recent call last) ───────────────────────────
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit  
+  \runtime\scriptrunner\exec_code.py:136 in exec_func_with_error_handling               
+                                                                                        
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit  
+  \runtime\scriptrunner\script_runner.py:827 in code_to_exec                            
+                                                                                        
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\ai_engine\app.py:50 in <module>    
+                                                                                        
+      47 from ai_engine.home_page import render_home_page  # noqa: E402                 
+      48 from ai_engine.twin_page import render_twin_page  # noqa: E402                 
+      49 from ai_engine.insights_page import render_insights_page  # noqa: E402         
+  >   50 from ai_engine.journal_page import render_journal_page  # noqa: E402           
+      51 from ai_engine.personalization.runtime import open_local_engine  # noqa: E402  
+      52 from ai_engine.navigation import PRIMARY_NAVIGATION  # noqa: E402              
+      53                                                                                
+                                                                                        
+  C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\journal_page.py:14 in    
+  <module>                                                                              
+                                                                                        
+     11                                                                                 
+     12 from ai_engine.chat.notes import LocalNotesStore                                
+     13 from ai_engine.icons import mask_uri                                            
+  >  14 from ai_engine.life_map.service import FEELINGS                                 
+     15 from ai_engine.navigation import PRIMARY_NAVIGATION                             
+     16 from ai_engine.video_chat.storage import TwinBridge                             
+     17                                                                                 
+────────────────────────────────────────────────────────────────────────────────────────
+ImportError: cannot import name 'FEELINGS' from 'ai_engine.life_map.service' 
+(C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\life_map\service.py)

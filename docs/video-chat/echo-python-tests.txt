@@ -1,0 +1,25 @@
+........................................................................ [ 19%]
+........................................................................ [ 39%]
+........................................................................ [ 59%]
+........................................................................ [ 79%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+============================== warnings summary ===============================
+ai_engine\vector_store.py:10
+  C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\vector_store.py:10: DeprecationWarning: `langchain-community` is being sunset and is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and migration guidance toward standalone integration packages.
+    from langchain_community.embeddings.huggingface import HuggingFaceEmbeddings
+
+.venv\Lib\site-packages\starlette\testclient.py:53
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\starlette\testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+tests/test_dataset_grounding.py::test_anxiety_sleep_retrieves_custom_qa
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\tests\test_dataset_grounding.py:26: LangChainDeprecationWarning: The class `HuggingFaceEmbeddings` was deprecated in LangChain 0.2.2 and will be removed in 1.0. An updated version of the class exists in the `langchain-huggingface package and should be used instead. To use it run `pip install -U `langchain-huggingface` and import as `from `langchain_huggingface import HuggingFaceEmbeddings``.
+    emb = HuggingFaceEmbeddings(
+
+tests/test_dataset_grounding.py::test_anxiety_sleep_retrieves_custom_qa
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\tests\test_dataset_grounding.py:31: LangChainDeprecationWarning: The class `Chroma` was deprecated in LangChain 0.2.9 and will be removed in 1.0. An updated version of the class exists in the `langchain-chroma package and should be used instead. To use it run `pip install -U `langchain-chroma` and import as `from `langchain_chroma import Chroma``.
+    return Chroma(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+361 passed, 4 warnings in 113.70s (0:01:53)

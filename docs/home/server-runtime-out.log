@@ -1,0 +1,122 @@
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8501
+
++------------------------- Traceback (most recent call last) --------------------------+
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit |
+| \runtime\scriptrunner\exec_code.py:136 in exec_func_with_error_handling              |
+|                                                                                      |
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit |
+| \runtime\scriptrunner\script_runner.py:827 in code_to_exec                           |
+|                                                                                      |
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\ai_engine\app.py:1135 in <module> |
+|                                                                                      |
+|   1132             fresh_chat_from_settings()                                        |
+|   1133             st.rerun()                                                        |
+|   1134                                                                               |
+| > 1135     render_settings_workspace(                                                |
+|   1136         provider=lambda: _render_ai_provider_panel(compact=False, slot="setti |
+|   1137         privacy=lambda: render_chat_settings(include_provider=False, include_ |
+|   1138         voice=render_groq_settings,                                           |
+|                                                                                      |
+| C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\settings_page.py:25 in  |
+| render_settings_workspace                                                            |
+|                                                                                      |
+|   22         with privacy_tab:                                                       |
+|   23             with st.container(key='mm_settings_privacy'):                       |
+|   24                 _intro('lock', 'Share only what you choose', 'Chat’s cloud-repl |
+| > 25                 privacy()                                                       |
+|   26         with voice_tab:                                                         |
+|   27             with st.container(key='mm_settings_voice'):                         |
+|   28                 _intro('mic', 'A voice, at your pace', 'Choose the optional spe |
+|                                                                                      |
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\ai_engine\app.py:1137 in <lambda> |
+|                                                                                      |
+|   1134                                                                               |
+|   1135     render_settings_workspace(                                                |
+|   1136         provider=lambda: _render_ai_provider_panel(compact=False, slot="setti |
+| > 1137         privacy=lambda: render_chat_settings(include_provider=False, include_ |
+|   1138         voice=render_groq_settings,                                           |
+|   1139         data=settings_data_controls,                                          |
+|   1140     )                                                                         |
++--------------------------------------------------------------------------------------+
+TypeError: render_chat_settings() got an unexpected keyword argument 'include_groq'
++------------------------- Traceback (most recent call last) --------------------------+
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit |
+| \runtime\scriptrunner\exec_code.py:136 in exec_func_with_error_handling              |
+|                                                                                      |
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit |
+| \runtime\scriptrunner\script_runner.py:827 in code_to_exec                           |
+|                                                                                      |
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\ai_engine\app.py:1137 in <module> |
+|                                                                                      |
+|   1134             fresh_chat_from_settings()                                        |
+|   1135             st.rerun()                                                        |
+|   1136                                                                               |
+| > 1137     render_settings_workspace(                                                |
+|   1138         provider=lambda: _render_ai_provider_panel(compact=False, slot="setti |
+|   1139         privacy=lambda: render_chat_settings(include_provider=False, include_ |
+|   1140         voice=lambda: render_groq_settings(as_expander=False),                |
+|                                                                                      |
+| C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\settings_page.py:25 in  |
+| render_settings_workspace                                                            |
+|                                                                                      |
+|   22         with privacy_tab:                                                       |
+|   23             with st.container(key='mm_settings_privacy'):                       |
+|   24                 _intro('lock', 'Share only what you choose', 'Chat’s cloud-repl |
+| > 25                 privacy()                                                       |
+|   26         with voice_tab:                                                         |
+|   27             with st.container(key='mm_settings_voice'):                         |
+|   28                 _intro('mic', 'A voice, at your pace', 'Choose the optional spe |
+|                                                                                      |
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\ai_engine\app.py:1139 in <lambda> |
+|                                                                                      |
+|   1136                                                                               |
+|   1137     render_settings_workspace(                                                |
+|   1138         provider=lambda: _render_ai_provider_panel(compact=False, slot="setti |
+| > 1139         privacy=lambda: render_chat_settings(include_provider=False, include_ |
+|   1140         voice=lambda: render_groq_settings(as_expander=False),                |
+|   1141         data=settings_data_controls,                                          |
+|   1142     )                                                                         |
++--------------------------------------------------------------------------------------+
+TypeError: render_chat_settings() got an unexpected keyword argument 'include_groq'
++------------------------- Traceback (most recent call last) --------------------------+
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit |
+| \runtime\scriptrunner\exec_code.py:136 in exec_func_with_error_handling              |
+|                                                                                      |
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\streamlit |
+| \runtime\scriptrunner\script_runner.py:827 in code_to_exec                           |
+|                                                                                      |
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\ai_engine\app.py:1137 in <module> |
+|                                                                                      |
+|   1134             fresh_chat_from_settings()                                        |
+|   1135             st.rerun()                                                        |
+|   1136                                                                               |
+| > 1137     render_settings_workspace(                                                |
+|   1138         provider=lambda: _render_ai_provider_panel(compact=False, slot="setti |
+|   1139         privacy=lambda: render_chat_settings(include_provider=False, include_ |
+|   1140         voice=lambda: render_groq_settings(as_expander=False),                |
+|                                                                                      |
+| C:\Users\Arnav\Desktop\Mental-Health\Mental-Health\ai_engine\settings_page.py:25 in  |
+| render_settings_workspace                                                            |
+|                                                                                      |
+|   22         with privacy_tab:                                                       |
+|   23             with st.container(key='mm_settings_privacy'):                       |
+|   24                 _intro('lock', 'Share only what you choose', 'Chat’s cloud-repl |
+| > 25                 privacy()                                                       |
+|   26         with voice_tab:                                                         |
+|   27             with st.container(key='mm_settings_voice'):                         |
+|   28                 _intro('mic', 'A voice, at your pace', 'Choose the optional spe |
+|                                                                                      |
+| C:\Users\Arnav\desktop\mental-health\Mental-Health\ai_engine\app.py:1139 in <lambda> |
+|                                                                                      |
+|   1136                                                                               |
+|   1137     render_settings_workspace(                                                |
+|   1138         provider=lambda: _render_ai_provider_panel(compact=False, slot="setti |
+| > 1139         privacy=lambda: render_chat_settings(include_provider=False, include_ |
+|   1140         voice=lambda: render_groq_settings(as_expander=False),                |
+|   1141         data=settings_data_controls,                                          |
+|   1142     )                                                                         |
++--------------------------------------------------------------------------------------+
+TypeError: render_chat_settings() got an unexpected keyword argument 'include_groq'

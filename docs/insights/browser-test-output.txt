@@ -1,0 +1,13 @@
+PASS desktop 1536x941: bounded layout, internal scrolling, reachable footer and local icons
+PASS wide 1917x907: bounded layout, internal scrolling, reachable footer and local icons
+PASS short 1280x724: bounded layout, internal scrolling, reachable footer and local icons
+PASS compact 1200x900: bounded layout, internal scrolling, reachable footer and local icons
+PASS tablet 1100x900: bounded layout, internal scrolling, reachable footer and local icons
+PASS mobile 390x844: bounded layout, internal scrolling, reachable footer and local icons
+PASS small-mobile 320x568: bounded layout, internal scrolling, reachable footer and local icons
+PASS very-short 1024x600: bounded layout, internal scrolling, reachable footer and local icons
+PASS Exact Chat sidebar geometry, fonts and icon masks; legacy working bookmark selects Insights
+PASS Date filters update actual counts, plot and style aggregates; small samples have no success rates or predicted mood
+PASS Source data, method disclosure and mobile chart/style layouts work; viewing/filtering leaves database and consent unchanged
+PASS Honest empty, unavailable and recovery states; crisis latch hides analytics and date controls
+PASS No JS errors, unexpected external browser requests or media-capture attempts; no model calls by Insights

@@ -1,0 +1,7 @@
+PASS desktop 1536x941: light Settings, Chat-sized sidebar, no page scroll
+PASS wide 1917x907: light Settings, Chat-sized sidebar, no page scroll
+PASS short 1280x724: light Settings, Chat-sized sidebar, no page scroll
+PASS tablet 1100x900: light Settings, Chat-sized sidebar, no page scroll
+PASS mobile 390x844: light Settings, Chat-sized sidebar, no page scroll
+PASS Tabs keep existing ChatGPT, Groq, consent and data controls; password fields empty; sidebar matches Chat
+PASS No JavaScript errors or unexpected external browser requests; no media permissions requested

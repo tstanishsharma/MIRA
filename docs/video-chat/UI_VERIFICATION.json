@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "Reference shell fits desktop, wide, tablet and mobile without page scroll; removed header icons/privacy tagline stay absent",
+    "Groq-only consent and missing-key instructions stay reachable on mobile without page overflow",
+    "Missing Groq key blocks microphone capture with actionable setup text; text-only still starts",
+    "Short provider-free dialog; recognition and replies enable on Start without extra switches, never on page open",
+    "Speech auto-submits and receives automatic spoken playback without a Send or review action",
+    "Synthetic microphone \u2192 AudioWorklet \u2192 voice WS \u2192 fake STT/LLM/TTS \u2192 browser audio",
+    "Speaker audio digitally looped into the real worklet is not uploaded; microphone track pauses during playback",
+    "After full playback and echo-clear delay, listening resumes automatically with no self-reply; stale capture frames are discarded",
+    "Captions/mute shortcuts and Talk now clear playback (11.3 ms) and safely resume listening",
+    "Live microphone meter exposes capture/quiet-input status without recording",
+    "Camera off releases the track and revokes cue analysis immediately",
+    "Voice disconnect releases capture, reconnects and resynchronizes state",
+    "Synthetic Groq error pauses and releases microphone capture while preserving text mode",
+    "Revoking voice consent releases microphone capture with no local transcription fallback",
+    "End releases all devices; explicit journal/Twin summary save and per-item delete work",
+    "Crisis and follow-up bypass generation, hide estimated signals/insights and show verified contacts",
+    "Permission-denied adapter path keeps text fallback usable",
+    "Device-local browser voice also blocks synthetic speaker leakage and automatically resumes capture",
+    "No JavaScript exceptions or unexpected external browser requests"
+  ],
+  "javascript_errors": [],
+  "unexpected_external_browser_hosts": [],
+  "interrupt_clear_ms": 11.3,
+  "scope": "Disposable fake adapters and synthetic media, NOT live Groq or physical mic/speaker verification."
+}

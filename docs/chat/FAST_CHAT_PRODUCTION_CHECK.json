@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Actual production Chat opens with saved cloud account connected",
+    "Composer renders with no application/JavaScript errors",
+    "No media permission requests, provider browser requests or submitted messages",
+    "Consent/history bytes unchanged; no production transcript or screenshot inspected"
+  ],
+  "scope": "Read-only production; no session mutations or live model calls."
+}

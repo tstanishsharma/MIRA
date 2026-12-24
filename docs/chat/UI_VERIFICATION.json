@@ -1,0 +1,31 @@
+{
+  "checks": [
+    "desktop 1672x941: panels/input inside viewport; fixed Video-sized sidebar, no Settings/card overlap; top-right controls removed",
+    "wide 1917x907: panels/input inside viewport; fixed Video-sized sidebar, no Settings/card overlap; top-right controls removed",
+    "short-desktop 1536x724: panels/input inside viewport; fixed Video-sized sidebar, no Settings/card overlap; top-right controls removed",
+    "small-desktop 1280x800: panels/input inside viewport; fixed Video-sized sidebar, no Settings/card overlap; top-right controls removed",
+    "compact-desktop 1200x900: panels/input inside viewport; fixed Video-sized sidebar, no Settings/card overlap; top-right controls removed",
+    "compact-short 1200x724: panels/input inside viewport; fixed Video-sized sidebar, no Settings/card overlap; top-right controls removed",
+    "tablet 1100x900: panels/input inside viewport; fixed Video-sized sidebar, no Settings/card overlap; top-right controls removed",
+    "mobile 390x844: panels/input inside viewport; fixed Video-sized sidebar, no Settings/card overlap; top-right controls removed",
+    "600px-short window: sidebar scrolls internally without card overlap or moving Chat",
+    "Focused composer has one outer border, no text-area/native nested rings; keyboard button focus retained",
+    "Enter sends; Shift+Enter newline; safe streamed reply visible; starters disappear after first send and stay hidden",
+    "Visible partial sentence before completion; Stop reaches provider cancellation",
+    "Notes save / edit / delete rendered correctly in the complete card",
+    "Provider failure and Retry without duplicating user turns",
+    "Paperclip upload and explicit attachment notice before any reply",
+    "Voice submits asynchronously and sends once automatically, without a second review/Send",
+    "Cancel transcription remains responsive; late STT result never sends or triggers a reply",
+    "OAuth Connect dialog / consent / mocked authorization handoff (not a live sign-in)",
+    "Offline grounding; crisis bypass with zero provider calls, hidden chips/encouragement",
+    "No unexpected outbound browser hosts or JavaScript errors"
+  ],
+  "live_oauth": false,
+  "live_stt": false,
+  "synthetic_send_to_user_bubble_ms": [
+    229.4,
+    389.3,
+    335.7
+  ]
+}

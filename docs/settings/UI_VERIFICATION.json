@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "desktop 1536x941: light Settings, Chat-sized sidebar, no page scroll",
+    "wide 1917x907: light Settings, Chat-sized sidebar, no page scroll",
+    "short 1280x724: light Settings, Chat-sized sidebar, no page scroll",
+    "tablet 1100x900: light Settings, Chat-sized sidebar, no page scroll",
+    "mobile 390x844: light Settings, Chat-sized sidebar, no page scroll",
+    "Tabs keep existing ChatGPT, Groq, consent and data controls; password fields empty; sidebar matches Chat",
+    "No JavaScript errors or unexpected external browser requests; no media permissions requested"
+  ],
+  "javascript_errors": [],
+  "unexpected_external_hosts": [],
+  "scope": "Read-only production Settings UI; no secrets typed, no media, no persistence writes from the runner."
+}

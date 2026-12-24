@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\Arnav\desktop\mental-health\Mental-Health\scripts\inspect_chat.py", line 14, in <module>
+    print(page.locator('body').inner_text()[-7000:])
+  File "C:\Users\Arnav\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u24d8' in position 251: character maps to <undefined>

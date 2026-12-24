@@ -1,0 +1,6 @@
+{
+  "removed_directory": "models/video-chat/whisper-tiny",
+  "removed_bytes": 78203619,
+  "local_video_whisper_exists": false,
+  "retained": "Piper, MediaPipe, Ollama, Chat optional adapter, credentials and user data untouched"
+}

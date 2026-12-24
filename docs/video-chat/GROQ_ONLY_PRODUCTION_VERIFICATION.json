@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "Fresh production Video route loads automatic voice UI",
+    "Short provider-free start dialog; removed switches/status text stay absent",
+    "No session start, capture, transcript, upload or saved-preference mutation",
+    "No JavaScript errors or external browser requests"
+  ],
+  "javascript_errors": [],
+  "unexpected_external_hosts": [],
+  "media_requests": 0,
+  "scope": "Production read-only; opening choices does not save them. No real Groq transcription or physical-device test."
+}

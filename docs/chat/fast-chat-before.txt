@@ -1,0 +1,2 @@
+{"run": 1, "stt_ms": 496.24, "first_safe_sentence_from_audio_ms": 5214.45, "reply_first_safe_sentence_ms": 4718.21, "total_ms": 5389.86, "provider_first_token_ms": null, "model": "gpt-6-luna", "reasoning_effort": "none", "stt_model": "whisper-large-v3-turbo", "fallback": false}
+{"run": 2, "stt_ms": 356.62, "first_safe_sentence_from_audio_ms": 3309.36, "reply_first_safe_sentence_ms": 2952.74, "total_ms": 3593.37, "provider_first_token_ms": null, "model": "gpt-6-luna", "reasoning_effort": "none", "stt_model": "whisper-large-v3-turbo", "fallback": false}

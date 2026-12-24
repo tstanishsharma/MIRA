@@ -1,0 +1,41 @@
+.............................FF.......................................   [100%]
+================================== FAILURES ===================================
+___________ test_real_speech_is_kept_when_whisper_appends_an_outro ____________
+
+    def test_real_speech_is_kept_when_whisper_appends_an_outro():
+        router, _ = make_router({'text':'I have been feeling stressed. Thank you for watching.',
+            'segments':[{'text':'I have been feeling stressed.','avg_logprob':-.1,'no_speech_prob':.05},
+                        {'text':'Thank you for watching.','avg_logprob':-.2,'no_speech_prob':.2}]})
+        result = router.transcribe(SPEECH, allow_groq=lambda:True)
+>       assert result.text == 'I have been feeling stressed.' and 'watching' not in result.text
+E       AssertionError: assert ('I have been feeling stressed' == 'I have been ...ing stressed.'
+E         
+E         - I have been feeling stressed.
+E         ?                             -
+E         + I have been feeling stressed)
+
+tests\test_video_groq_stt.py:149: AssertionError
+__________ test_thank_you_again_appended_to_real_speech_is_stripped ___________
+
+    def test_thank_you_again_appended_to_real_speech_is_stripped():
+        router, _ = make_router({'text':'I have been feeling stressed. Thank you again.',
+            'segments':[{'text':'I have been feeling stressed.','avg_logprob':-.1,'no_speech_prob':.05},
+                        {'text':'Thank you again.','avg_logprob':-.2,'no_speech_prob':.2}]})
+>       assert router.transcribe(SPEECH, allow_groq=lambda:True).text == 'I have been feeling stressed.'
+E       AssertionError: assert 'I have been feeling stressed' == 'I have been ...ing stressed.'
+E         
+E         - I have been feeling stressed.
+E         ?                             -
+E         + I have been feeling stressed
+
+tests\test_video_groq_stt.py:156: AssertionError
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:53
+  C:\Users\Arnav\desktop\mental-health\Mental-Health\.venv\Lib\site-packages\starlette\testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_video_groq_stt.py::test_real_speech_is_kept_when_whisper_appends_an_outro
+FAILED tests/test_video_groq_stt.py::test_thank_you_again_appended_to_real_speech_is_stripped
+2 failed, 68 passed, 1 warning in 3.45s

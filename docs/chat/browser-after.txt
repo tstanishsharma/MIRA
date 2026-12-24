@@ -1,0 +1,60 @@
+MindMate
+Home
+Chat
+Video Chat
+Journal
+Insights
+My Twin
+Settings
+You’re doing great
+Small steps create big change.
+Chat with MindMate
+
+A space to pause, reflect, and work through things.
+
+Offline
+
+info
+expand_more
+more_horiz
+expand_more
+Hi, I’m here with you.
+What’s been on your mind today?
+10:24 AM
+I’ve been overwhelmed trying to keep up with everything.
+10:25 AM
+That sounds like a lot to carry at once.
+Would it help to unpack what feels most urgent, one thing at a time?
+10:26 AM
+
+Copy
+
+Save to notes
+
+Retry
+
+spa
+
+Help me unwind
+
+psychology
+
+Sort through my thoughts
+
+light_mode
+
+Try a grounding exercise
+
+Your space
+
+No pressure to have it all figured out.
+
+This is a safe and private space to share your thoughts, ask questions, or just talk. I’m here to listen and support you.
+
+Conversation notes
+Nothing saved yet
+If you choose to save notes later, they’ll appear here.
+Nothing is being sent anywhere right now. Offline content stays in this session unless you choose to save it.
+[{"s": ".st-key-mm_chat_panel", "tag": "stVerticalBlock", "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "16px", "height": "893px", "gap": "0px", "flex": "0 0 auto", "rect": {"x": 258, "y": 24, "width": 1030.3125, "height": 893, "top": 24, "right": 1288.3125, "bottom": 917, "left": 258}, "children": [["DIV", "stLayoutWrapper", "st-emotion-cache-18kf3ut e1dhag914"], ["DIV", "stLayoutWrapper", "st-emotion-cache-18kf3ut e1dhag914"]]}, {"s": ".st-key-mm_header", "tag": "stHorizontalBlock", "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "16px", "height": "82.3906px", "gap": "10px", "flex": "1 0 0%", "rect": {"x": 289, "y": 53, "width": 968.3125, "height": 82.390625, "top": 53, "right": 1257.3125, "bottom": 135.390625, "left": 289}, "children": [["DIV", "stElementContainer", "stElementContainer element-container st-emotion-cache-17bqylz e1dhag911"], ["DIV", "stLayoutWrapper", "st-emotion-cache-6ka4iz e1dhag914"], ["DIV", "stElementContainer", "stElementContainer element-container st-key-mm_notes_toggle st-emotion-cache-vaeavp e1dhag911"], ["DIV", "stLayoutWrapper", "st-emotion-cache-6ka4iz e1dhag914"]]}, {"s": ".st-key-mm_workspace", "tag": "stVerticalBlock", "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "16px", "height": "893px", "gap": "16px", "flex": "1 1 0%", "rect": {"x": 258, "y": 24, "width": 1390, "height": 893, "top": 24, "right": 1648, "bottom": 917, "left": 258}, "children": [["DIV", "stLayoutWrapper", "st-emotion-cache-18kf3ut e1dhag914"]]}, {"s": ".st-key-mm_badge", "tag": "stHorizontalBlock", "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "16px", "height": "48px", "gap": "4px", "flex": "1 0 0%", "rect": {"x": 1083.859375, "y": 58.1875, "width": 135.453125, "height": 48, "top": 58.1875, "right": 1219.3125, "bottom": 106.1875, "left": 1083.859375}, "children": [["DIV", "stElementContainer", "stElementContainer element-container st-emotion-cache-17bqylz e1dhag911"], ["DIV", "stLayoutWrapper", "st-emotion-cache-6ka4iz e1dhag914"]]}, {"s": ".st-key-mm_right_rail", "tag": "stVerticalBlock", "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "16px", "height": "893px", "gap": "14px", "flex": "0 0 auto", "rect": {"x": 1302.3125, "y": 24, "width": 345.6875, "height": 893, "top": 24, "right": 1648, "bottom": 917, "left": 1302.3125}, "children": [["DIV", "stElementContainer", "stElementContainer element-container st-emotion-cache-3pwa5w e1dhag911"], ["DIV", "stLayoutWrapper", "st-emotion-cache-18kf3ut e1dhag914"]]}, {"s": ".st-key-mm_notes_card", "tag": "stVerticalBlock", "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "16px", "height": "452.125px", "gap": "0px", "flex": "1 1 0%", "rect": {"x": 1302.3125, "y": 464.875, "width": 345.6875, "height": 452.125, "top": 464.875, "right": 1648, "bottom": 917, "left": 1302.3125}, "children": [["DIV", "stElementContainer", "stElementContainer element-container st-emotion-cache-3pwa5w e1dhag911"], ["DIV", "stElementContainer", "stElementContainer element-container st-emotion-cache-3pwa5w e1dhag911"], ["DIV", "stElementContainer", "stElementContainer element-container st-emotion-cache-3pwa5w e1dhag911"]]}, {"s": ".st-key-mm_thread", "tag": "stVerticalBlock", "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "16px", "height": "586.609px", "gap": "16px", "flex": "1 1 0%", "rect": {"x": 289, "y": 135.390625, "width": 968.3125, "height": 586.609375, "top": 135.390625, "right": 1257.3125, "bottom": 722, "left": 289}, "children": [["DIV", "stElementContainer", "stElementContainer element-container st-emotion-cache-3pwa5w e1dhag911"], ["DIV", "stLayoutWrapper", "st-emotion-cache-18kf3ut e1dhag914"]]}, {"s": ".mm-message-bubble", "tag": null, "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "21px", "height": "94.1562px", "gap": "normal", "flex": "0 1 auto", "rect": {"x": 357, "y": 155.390625, "width": 364.109375, "height": 94.15625, "top": 155.390625, "right": 721.109375, "bottom": 249.546875, "left": 357}, "children": [["BR", null, ""]]}, {"s": ".mm-chat-heading h1", "tag": null, "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "32px", "height": "38.3906px", "gap": "normal", "flex": "0 1 auto", "rect": {"x": 289, "y": 53, "width": 784.859375, "height": 38.390625, "top": 53, "right": 1073.859375, "bottom": 91.390625, "left": 289}, "children": [["SPAN", null, "st-emotion-cache-0 ewutnf13"], ["SPAN", "stHeaderActionElements", "st-emotion-cache-1i6bcf7 ewutnf14"]]}, {"s": ".st-key-mm_suggestions button p", "tag": null, "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "16px", "height": "auto", "gap": "normal", "flex": "0 1 auto", "rect": {"x": 468.125, "y": 743.203125, "width": 121.3125, "height": 20, "top": 743.203125, "right": 589.4375, "bottom": 763.203125, "left": 468.125}, "children": []}, {"s": "[data-testid=\"stChatInput\"]", "tag": "stChatInput", "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "16px", "height": "100px", "gap": "normal", "flex": "0 1 auto", "rect": {"x": 289, "y": 792, "width": 968.3125, "height": 100, "top": 792, "right": 1257.3125, "bottom": 892, "left": 289}, "children": [["DIV", null, "st-emotion-cache-ff6pcj e1p9v2yr1"]]}, {"s": ".mm-chat-top-spacer", "tag": null, "font": "Inter, \"Segoe UI\", sans-serif", "fontSize": "16px", "height": "24px", "gap": "normal", "flex": "0 1 auto", "rect": {"x": 258, "y": 16, "width": 1390, "height": 24, "top": 16, "right": 1648, "bottom": 40, "left": 258}, "children": []}]
+True
+[['stVerticalBlock', 'stVerticalBlock st-key-mm_thread st-emotion-cache-q25c8l e1dhag913', 'flex', '586.609px', '1 1 0%'], ['stLayoutWrapper', 'st-emotion-cache-18kf3ut e1dhag914', 'flex', '586.609px', '1 1 0%'], ['stVerticalBlock', 'stVerticalBlock st-emotion-cache-q25c8l e1dhag913', 'flex', '756.609px', '1 1 0%'], ['stLayoutWrapper', 'st-emotion-cache-18kf3ut e1dhag914', 'flex', '756.609px', '1 1 0%'], ['stVerticalBlock', 'stVerticalBlock st-key-mm_chat_panel st-emotion-cache-q25c8l e1dhag913', 'flex', '893px', '0 0 auto'], ['stLayoutWrapper', 'st-emotion-cache-18kf3ut e1dhag914', 'flex', '893px', '0 1 auto'], ['stVerticalBlock', 'stVerticalBlock st-emotion-cache-1bnbo98 e1dhag913', 'flex', '893px', '1 1 0%'], ['stColumn', 'stColumn st-emotion-cache-1vunwkh e1dhag912', 'block', '893px', '1 1 calc(74.6269% - 16px)']]

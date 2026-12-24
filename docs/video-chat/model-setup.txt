@@ -1,0 +1,9 @@
+Downloading: models\video-chat\whisper-tiny\config.json
+Downloading: models\video-chat\whisper-tiny\model.bin
+Downloading: models\video-chat\whisper-tiny\tokenizer.json
+Downloading: models\video-chat\whisper-tiny\vocabulary.txt
+Downloading: models\video-chat\piper\en_US-lessac-medium.onnx
+Downloading: models\video-chat\piper\en_US-lessac-medium.onnx.json
+Downloading: models\video-chat\piper\MODEL_CARD
+Downloading: models\video-chat\face_landmarker.task
+Local media models ready. No models will be downloaded during sessions.

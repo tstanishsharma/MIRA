@@ -1,0 +1,9 @@
+2026-10-21 00:33:30.063 Uvicorn server started on 127.0.0.1:8501
+2026-10-21 00:33:59.359 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+WARNING: Logging before InitGoogle() is written to STDERR
+W0000 00:00:1792523048.681547    5284 face_landmarker_graph.cc:180] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1792523048.691760    6176 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1792523048.708245    6176 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.

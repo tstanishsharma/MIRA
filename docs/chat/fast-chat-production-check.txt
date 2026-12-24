@@ -1,0 +1,4 @@
+PASS: Actual production Chat opens with saved cloud account connected
+PASS: Composer renders with no application/JavaScript errors
+PASS: No media permission requests, provider browser requests or submitted messages
+PASS: Consent/history bytes unchanged; no production transcript or screenshot inspected

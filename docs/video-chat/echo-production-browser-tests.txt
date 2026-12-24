@@ -1,0 +1,4 @@
+PASS Fresh production Video route loads automatic voice UI
+PASS Short provider-free start dialog; removed switches/status text stay absent
+PASS No session start, capture, transcript, upload or saved-preference mutation
+PASS No JavaScript errors or external browser requests
