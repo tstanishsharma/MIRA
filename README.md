@@ -19,7 +19,7 @@ missing cloud access produces an actionable error or labelled local support.
    `GROQ_API_KEY` in your ignored `ai_engine/.env` and restart the app; an
    environment key takes precedence over a saved key.
 3. Press **Test Groq connection**. This explicitly checks key/model access
-   without uploading audio. Merely opening Settings does not contact Groq.
+   without uploaded audio. Merely opening Settings does not contact Groq.
 4. Connect ChatGPT in **Settings → AI & connections** for generated replies.
 5. Open **Video Chat**, enable **Microphone** if wanted, and press **Start session**.
    The short dialog discloses online processing; speech recognition and AI replies
